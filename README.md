@@ -110,7 +110,7 @@ Jumlah user: 5 | Jumlah konten: 3
 ## Struktur Repository
 
 ```text
-nama-repo/
+mini-lms/
  ├── README.md
  ├── docs/
  │    └── class-diagram.png
